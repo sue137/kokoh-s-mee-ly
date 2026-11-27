@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Anniversary 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Intro envelope -->
+  <div id="intro" class="intro">
+    <button id="envelope" class="envelope" aria-label="Open the surprise">
+      <span class="env-flap"></span>
+      <span class="env-body"></span>
+      <span class="env-heart">💌</span>
+    </button>
+    <p class="intro-text">Tap the envelope, love…</p>
+  </div>
+
+  <!-- floating hearts live here -->
+  <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+  <main id="site" class="site hidden">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow">Happy Anniversary</p>
+      <h1 id="names" class="names">Ko Ko<span class="amp">&amp;</span>Mee</h1>
+      <div class="big-heart" aria-hidden="true">❤</div>
+      <p id="tagline" class="tagline"></p>
+      <a href="#counter" class="scroll-hint">scroll down ↓</a>
+    </section>
+
+    <!-- Counter -->
+    <section id="counter" class="section reveal">
+      <h2>We've been together for</h2>
+      <div class="counter" id="counterBox">
+        <div><b id="cYears">0</b><span>years</span></div>
+        <div><b id="cMonths">0</b><span>months</span></div>
+        <div><b id="cDays">0</b><span>days</span></div>
+        <div><b id="cHours">0</b><span>hours</span></div>
+        <div><b id="cMins">0</b><span>mins</span></div>
+        <div><b id="cSecs">0</b><span>secs</span></div>
+      </div>
+      <p class="small">and every second is my favorite 💗</p>
+    </section>
+
+    <!-- Moments -->
+    <section class="section">
+      <h2 class="reveal">Our Moments</h2>
+      <p class="small reveal">Tap a photo frame to add your own picture 📸</p>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <!-- Love letter -->
+    <section class="section reveal">
+      <h2>A little letter</h2>
+      <div class="letter" id="letter">
+        <p id="letterText" class="letter-text"></p>
+        <span class="cursor">|</span>
+      </div>
+    </section>
+
+    <!-- Surprise -->
+    <section class="section final reveal">
+      <h2>One more thing…</h2>
+      <button id="surprise" class="btn">Click me 💖</button>
+      <p id="surpriseMsg" class="surprise-msg"></p>
+    </section>
+
+    <footer class="footer">Made with love 💕</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
