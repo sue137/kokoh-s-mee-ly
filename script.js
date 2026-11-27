@@ -198,7 +198,7 @@ function typeLetter() {
   let i = 0;
   (function step() {
     el.textContent = text.slice(0, ++i);
-    if (i < text.length) setTimeout(step, 45);
+    if (i < text.length) setTimeout(step, 20);
   })();
 }
 
