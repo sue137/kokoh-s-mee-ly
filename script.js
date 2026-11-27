@@ -15,7 +15,7 @@ const CONFIG = {
     { date: "",      title: "",    text: "",                  photo: "IMG_4537.JPG" },
     { date: "",      title: "",     text: "",   photo: "IMG_4609.JPG" },
     { date: "",   title: "",      text: "",           photo: "IMG_4647.JPG" },
-    { date: "",         title: "",     text: "",                   photo: "IMG_4659.JPG" }
+    { date: "",         title: "",     text: "",                   photo: "IMG_4691.jpg" }
   ],
 
   letter:
